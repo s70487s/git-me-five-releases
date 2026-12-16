@@ -1,9 +1,9 @@
 {
-  "version": "0.2.1",
-  "build": "20261216.5",
+  "version": "0.2.2",
+  "build": "20261216.6",
   "date": "2026-12-16",
-  "notes": "・有新版提醒：之後出新版會在左上角通知，可直接下載\n・四種色系（深色、淺色、午夜藍、深米色）與三段字體大小\n・Pull 後自動跳到最新的 commit\n・掃描資料夾找 repo、搜尋已加入的 repo\n・右鍵刪除本地／遠端分支，被 worktree 使用中的分支會先說明\n・用 GitHub PR 判斷分支是否已合併（含 squash／rebase）\n・外部改檔或在終端機操作後自動刷新\n・逐行解衝突、Merge／Rebase／Cherry-pick\n・歡迎頁 Clone、環境與 SSH 金鑰連線檢查",
-  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.1",
-  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.1/Git.Me.Five-0.2.1-20261216.5-universal.dmg",
-  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.1/Git.Me.Five-0.2.1-20261216.5-win-x64.zip"
+  "notes": "・Mac 版補上簽章：從網路下載後不會再被說「已損毀」，照系統設定「仍要打開」就能用\n・更新視窗依 Mac／Windows 列出更新步驟，並加上「安裝說明」\n・App 一直開著也會定期檢查新版",
+  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.2",
+  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.2/Git.Me.Five-0.2.2-20261216.6-universal.dmg",
+  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.2/Git.Me.Five-0.2.2-20261216.6-win-x64.zip"
 }
