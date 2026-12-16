@@ -1,0 +1,9 @@
+{
+  "version": "0.2.1",
+  "build": "20261216.5",
+  "date": "2026-12-16",
+  "notes": "・有新版提醒：之後出新版會在左上角通知，可直接下載\n・四種色系（深色、淺色、午夜藍、深米色）與三段字體大小\n・Pull 後自動跳到最新的 commit\n・掃描資料夾找 repo、搜尋已加入的 repo\n・右鍵刪除本地／遠端分支，被 worktree 使用中的分支會先說明\n・用 GitHub PR 判斷分支是否已合併（含 squash／rebase）\n・外部改檔或在終端機操作後自動刷新\n・逐行解衝突、Merge／Rebase／Cherry-pick\n・歡迎頁 Clone、環境與 SSH 金鑰連線檢查",
+  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.1",
+  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.1/Git.Me.Five-0.2.1-20261216.5-universal.dmg",
+  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.1/Git.Me.Five-0.2.1-20261216.5-win-x64.zip"
+}
