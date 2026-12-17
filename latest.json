@@ -1,9 +1,9 @@
 {
-  "version": "0.2.2",
-  "build": "20261216.6",
-  "date": "2026-12-16",
-  "notes": "・Mac 版補上簽章：從網路下載後不會再被說「已損毀」，照系統設定「仍要打開」就能用\n・更新視窗依 Mac／Windows 列出更新步驟，並加上「安裝說明」\n・App 一直開著也會定期檢查新版",
-  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.2",
-  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.2/Git.Me.Five-0.2.2-20261216.6-universal.dmg",
-  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.2/Git.Me.Five-0.2.2-20261216.6-win-x64.zip"
+  "version": "0.2.3",
+  "build": "20261217.2",
+  "date": "2026-12-17",
+  "notes": "・commit 詳情顯示內文與共同作者\n・檢查更新避開 raw 檔 CDN 快取",
+  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.3",
+  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.3/Git.Me.Five-0.2.3-20261217.2-universal.dmg",
+  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.3/Git.Me.Five-0.2.3-20261217.2-win-x64.zip"
 }
