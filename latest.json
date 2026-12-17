@@ -1,9 +1,9 @@
 {
-  "version": "0.2.3",
-  "build": "20261217.2",
+  "version": "0.2.4",
+  "build": "20261217.6",
   "date": "2026-12-17",
-  "notes": "・commit 詳情顯示內文與共同作者\n・檢查更新避開 raw 檔 CDN 快取",
-  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.3",
-  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.3/Git.Me.Five-0.2.3-20261217.2-universal.dmg",
-  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.3/Git.Me.Five-0.2.3-20261217.2-win-x64.zip"
+  "notes": "・stash 畫在分支右邊、選取時加粗線條、檔案樹加 Expand All\n・加強 diff 新增／刪除行的顏色對比\n・graph 上待 pull 的 commit 改畫空心虛線圈加向下箭頭",
+  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.4",
+  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.4/Git.Me.Five-0.2.4-20261217.6-universal.dmg",
+  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.4/Git.Me.Five-0.2.4-20261217.6-win-x64.zip"
 }
