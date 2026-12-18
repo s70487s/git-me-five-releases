@@ -1,9 +1,9 @@
 {
-  "version": "0.2.5",
-  "build": "20261217.10",
-  "date": "2026-12-17",
-  "notes": "・lane 間距加寬、點 WIP 時標出 parent\n・點 WIP 後清掉上一個 stash 的基準列標示",
-  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.5",
-  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.5/Git.Me.Five-0.2.5-20261217.10-universal.dmg",
-  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.5/Git.Me.Five-0.2.5-20261217.10-win-x64.zip"
+  "version": "0.2.6",
+  "build": "20261218.2",
+  "date": "2026-12-18",
+  "notes": "・檔案 diff 靠左、上下填滿，開著時可以直接點右側其他檔案切換\n・修正「關於 → 檢查更新」有新版時，更新視窗一閃就被關掉",
+  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.6",
+  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.6/Git.Me.Five-0.2.6-20261218.2-universal.dmg",
+  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.6/Git.Me.Five-0.2.6-20261218.2-win-x64.zip"
 }
