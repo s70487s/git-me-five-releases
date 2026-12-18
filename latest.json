@@ -1,9 +1,9 @@
 {
-  "version": "0.2.6",
-  "build": "20261218.2",
+  "version": "0.2.7",
+  "build": "20261218.5",
   "date": "2026-12-18",
-  "notes": "・檔案 diff 靠左、上下填滿，開著時可以直接點右側其他檔案切換\n・修正「關於 → 檢查更新」有新版時，更新視窗一閃就被關掉",
-  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.6",
-  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.6/Git.Me.Five-0.2.6-20261218.2-universal.dmg",
-  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.6/Git.Me.Five-0.2.6-20261218.2-win-x64.zip"
+  "notes": "・工具列左邊顯示合併衝突預警：目前分支合併到 main 會衝突時提醒，滑鼠移上去列出檔案\n・頁籤右鍵選單：開啟資料夾、複製位置、關閉頁籤、關閉其他頁籤\n・「我的 repo」清單中，文件／下載項目裡的 repo 顯示上次開啟時的分支",
+  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.7",
+  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.7/Git.Me.Five-0.2.7-20261218.5-universal.dmg",
+  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.7/Git.Me.Five-0.2.7-20261218.5-win-x64.zip"
 }
