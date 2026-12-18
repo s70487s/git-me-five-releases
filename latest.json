@@ -1,9 +1,9 @@
 {
-  "version": "0.2.7",
-  "build": "20261218.5",
+  "version": "0.2.8",
+  "build": "20261218.6",
   "date": "2026-12-18",
-  "notes": "・工具列左邊顯示合併衝突預警：目前分支合併到 main 會衝突時提醒，滑鼠移上去列出檔案\n・頁籤右鍵選單：開啟資料夾、複製位置、關閉頁籤、關閉其他頁籤\n・「我的 repo」清單中，文件／下載項目裡的 repo 顯示上次開啟時的分支",
-  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.7",
-  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.7/Git.Me.Five-0.2.7-20261218.5-universal.dmg",
-  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.7/Git.Me.Five-0.2.7-20261218.5-win-x64.zip"
+  "notes": "・移除工具列左邊的合併衝突預警（比較的目標分支常常不是實際要合併的分支，提示沒有參考價值）",
+  "page": "https://github.com/s70487s/git-me-five-releases/releases/tag/v0.2.8",
+  "mac": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.8/Git.Me.Five-0.2.8-20261218.6-universal.dmg",
+  "win": "https://github.com/s70487s/git-me-five-releases/releases/download/v0.2.8/Git.Me.Five-0.2.8-20261218.6-win-x64.zip"
 }
